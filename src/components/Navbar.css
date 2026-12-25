@@ -1,0 +1,128 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-ground);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color 0.35s var(--ease-editorial), border-color 0.35s var(--ease-editorial);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 4.5rem;
+  gap: 1.5rem;
+}
+
+.navbar__brand {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--ink-primary);
+  white-space: nowrap;
+}
+
+.navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navbar__list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.25rem;
+}
+
+.navbar__link {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  letter-spacing: 0.02em;
+  position: relative;
+  padding: 0.25rem 0;
+  transition: color 0.2s var(--ease-editorial);
+}
+
+.navbar__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--accent-sand);
+  transition: width 0.25s var(--ease-editorial);
+}
+
+.navbar__link:hover {
+  color: var(--ink-primary);
+}
+
+.navbar__link:hover::after {
+  width: 100%;
+}
+
+.navbar__theme-toggle {
+  background-color: transparent;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  padding: 0.4rem 0.95rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: var(--ink-primary);
+  transition: background-color 0.2s var(--ease-editorial), color 0.2s var(--ease-editorial), border-color 0.2s var(--ease-editorial);
+}
+
+.navbar__theme-toggle:hover {
+  background-color: var(--ink-primary);
+  color: var(--bg-ground);
+  border-color: var(--ink-primary);
+}
+
+.navbar__menu-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.35rem 0.75rem;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 960px) {
+  .navbar__menu-toggle {
+    display: inline-block;
+  }
+
+  .navbar__nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: var(--bg-ground);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 1.25rem 1.5rem 1.5rem;
+    gap: 1.25rem;
+  }
+
+  .navbar__nav--open {
+    display: flex;
+  }
+
+  .navbar__list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+    width: 100%;
+  }
+}

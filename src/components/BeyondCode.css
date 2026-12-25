@@ -1,0 +1,51 @@
+.beyond {
+  padding: 5.5rem 0;
+}
+
+.beyond__header {
+  margin-bottom: 3rem;
+}
+
+.beyond__title {
+  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  line-height: 1.12;
+  margin-top: 0.75rem;
+  color: var(--ink-primary);
+}
+
+.beyond__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2.25rem;
+}
+
+.beyond__card {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.beyond__label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-sand);
+  margin-bottom: 0.75rem;
+}
+
+.beyond__item-title {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink-primary);
+  margin: 0 0 0.65rem;
+}
+
+.beyond__description {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+  margin: 0;
+}

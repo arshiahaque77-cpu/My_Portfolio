@@ -1,0 +1,48 @@
+:root {
+  /* Core Palette (Light Mode) */
+  --bg-ground: #F8F5F0;        /* Alabaster */
+  --bg-surface: #EFE9DF;       /* Soft Alabaster panel */
+  --bg-elevated: #FFFFFF;      /* Crisp card/modal surface */
+
+  --ink-primary: #3A000C;      /* Deep Wine */
+  --ink-secondary: #6A1C1A;    /* Crimson Velvet */
+  --ink-muted: #7C5A52;        /* Muted wine-sand */
+
+  --accent-sand: #B38F6F;      /* Warm Sand */
+  --accent-champagne: #E4D8C8; /* Champagne */
+  --accent-velvet: #6A1C1A;    /* Crimson Velvet */
+
+  --border-subtle: rgba(106, 28, 26, 0.18);
+  --border-strong: rgba(58, 0, 12, 0.34);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Layout */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-pill: 999px;
+  --container-max: 1160px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='dark'] {
+  /* Dark Mode (Burgundy Ground) */
+  --bg-ground: #5f111e;        /* Requested Burgundy ground */
+  --bg-surface: #4b0c17;       /* Deeper burgundy panel */
+  --bg-elevated: #6e1726;      /* Subtle lifted burgundy card */
+
+  --ink-primary: #F8F5F0;      /* Alabaster for readability */
+  --ink-secondary: #E4D8C8;    /* Champagne for secondary copy */
+  --ink-muted: #d8c2b0;        /* Soft sand-champagne */
+
+  --accent-sand: #B38F6F;      /* Warm Sand */
+  --accent-champagne: #E4D8C8; /* Champagne */
+  --accent-velvet: #E4D8C8;    /* Champagne highlight on dark */
+
+  --border-subtle: rgba(228, 216, 200, 0.22);
+  --border-strong: rgba(248, 245, 240, 0.38);
+}

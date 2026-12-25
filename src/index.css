@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Palette */
+  --bg-ground: #F8F5F0;
+  --bg-surface: #EFE9E0;
+  --ink-primary: #2A0A10;
+  --ink-secondary: #5A3B42;
+  --accent-sand: #9C7A54;
+  --border-subtle: rgba(95, 17, 30, 0.16);
+  --border-strong: rgba(95, 17, 30, 0.42);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii & Motion */
+  --radius-sm: 4px;
+  --radius-pill: 999px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Dark Mode — Burgundy Ground with Gold Typography */
+[data-theme='dark'] {
+  --bg-ground: #5f111e;
+  --bg-surface: #4a0d17;
+  --ink-primary: #e8c77b;
+  --ink-secondary: #d4b06a;
+  --accent-sand: #f0d799;
+  --border-subtle: rgba(232, 199, 123, 0.25);
+  --border-strong: rgba(232, 199, 123, 0.55);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-ground);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 0.35s var(--ease-editorial),
+    color 0.35s var(--ease-editorial);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(100% - 3rem, 1140px);
+  margin-inline: auto;
+}
+
+.section-block {
+  scroll-margin-top: 5.5rem;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent-sand);
+}
+
+.display-heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+/* Clean PDF Print Styles for Auto-Updating CV */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .navbar,
+  .quote-scroll,
+  .footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .cv-printable {
+    padding: 0 !important;
+    margin: 0 !important;
+    color: #111111 !important;
+  }
+
+  .cv-printable * {
+    color: #111111 !important;
+    border-color: #cccccc !important;
+  }
+}
